@@ -1,4 +1,4 @@
-# Creating a window
+**Creating a window**
 
     require "gui"
 
@@ -7,7 +7,21 @@
 
     gui.run()
 
-# Creating a button
+** Creating a label **
+
+    require "gui"
+
+    local window = gui.create_window()
+    window.title = "Label Demo"
+
+    local label = window:add_label()
+    label.x = 10
+    label.y = 10
+    label.text = "Hello, world!"
+
+    gui.run()
+
+**Creating a button**
 
     require "gui"
 
@@ -21,7 +35,7 @@
 
     gui.run()
 
-# Responding to a button click
+**Responding to a button click**
 
     require "gui"
 
