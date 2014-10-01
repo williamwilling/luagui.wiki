@@ -1,4 +1,4 @@
-** Creating a label **
+**Creating a label**
 
     require "gui"
 
