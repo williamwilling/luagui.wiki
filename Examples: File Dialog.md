@@ -5,7 +5,7 @@
     local window = gui.create_window()
     window.title = "Open File Dialog Demo"
     
-    local file_dialog =window:create_file_dialog()
+    local file_dialog = window:create_file_dialog()
     file_dialog:open()
     
     gui.run()
