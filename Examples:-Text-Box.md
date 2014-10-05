@@ -1,0 +1,81 @@
+**Creating a text box**
+
+    require "gui"
+
+    local window = gui.create_window()
+    window.title = "Text Box Demo"
+    
+    local text_box = window:add_text_box()
+    text_box.x = 8
+    text_box.y = 8
+    text_box.width = 150
+    
+    gui.run()
+
+**Creating a multiline textbox**
+
+    require "gui"
+
+    local window = gui.create_window()
+    window.title = "Multiline Demo"
+    
+    local text_box = window:add_text_box()
+    text_box.multiline = true
+    text_box.x = 8
+    text_box.y = 8
+    text_box.width = 150
+    text_box.height = 200
+    
+    gui.run()
+
+**Enabling word wrap**
+
+    require "gui"
+
+    local window = gui.create_window()
+    window.title = "Word Wrap Demo"
+    
+    local text_box = window:add_text_box()
+    text_box.multiline = true
+    text_box.word_wrap = true
+    text_box.x = 8
+    text_box.y = 8
+    text_box.width = 150
+    text_box.height = 200
+    
+    gui.run()
+
+**Changing the text in a text box**
+    require "gui"
+
+    local window = gui.create_window()
+    window.title = "Text Changed Demo"
+    
+    local text_box = window:add_text_box()
+    text_box.multiline = true
+    text_box.width = 250
+    text_box.height = 100
+    text_box.text = "It was many and many a year ago,\nIn a kingdom by the sea."
+    
+    function text_box:on_text_changed()
+      label.text = text_box.text
+    end
+    
+    gui.run()
+
+**Responding to a text change**
+
+    require "gui"
+
+    local window = gui.create_window()
+    window.title = "Text Changed Demo"
+    
+    local label = window:add_label()
+    local text_box = window:add_text_box()
+    text_box.y = 16
+    
+    function text_box:on_text_changed()
+      label.text = text_box.text
+    end
+    
+    gui.run()
