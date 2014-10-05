@@ -58,10 +58,6 @@
     text_box.height = 100
     text_box.text = "It was many and many a year ago,\nIn a kingdom by the sea."
     
-    function text_box:on_text_changed()
-      label.text = text_box.text
-    end
-    
     gui.run()
 
 **Responding to a text change**
