@@ -1,4 +1,4 @@
-#Creating a button
+*Creating a button*
 
     require "gui"
 
@@ -12,7 +12,7 @@
 
     gui.run()
 
-#Responding to a button click
+*Responding to a button click*
 
     require "gui"
 
