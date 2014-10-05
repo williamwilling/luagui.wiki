@@ -46,6 +46,7 @@
     gui.run()
 
 **Changing the text in a text box**
+
     require "gui"
 
     local window = gui.create_window()
