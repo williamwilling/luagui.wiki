@@ -17,7 +17,7 @@
     require "gui"
 
     local window = gui.create_window()
-    window.title = "ClickDemo"
+    window.title = "Click Demo"
 
     local button = window:add_button()
     button.x = 10
