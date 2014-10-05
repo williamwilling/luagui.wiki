@@ -2,4 +2,5 @@
   * [Button](https://github.com/williamwilling/luagui/wiki/Examples:-Button)
   * [Label](https://github.com/williamwilling/luagui/wiki/Examples:-Label)
   * [Menu Bar](https://github.com/williamwilling/luagui/wiki/Examples:-Menu-Bar)
+  * [Text Box](https://github.com/williamwilling/luagui/wiki/Examples:-Text-Box)
   * [Window](https://github.com/williamwilling/luagui/wiki/Examples:-Window)
