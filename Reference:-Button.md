@@ -1,7 +1,7 @@
 #Button
 A button in a window or on a dialog box.
 
-#Members
+##Members
 
 properties | description
 -----------|------------
