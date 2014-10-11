@@ -7,7 +7,7 @@ A box in which the user can enter text.
 property | description
 ---------|------------
 `anchor` | The sides of the window the text box anchors to.
-`background_colo`r | The text box's background color.
+`background_color` | The text box's background color.
 `height` | The text box's height in pixels.
 `multiline` | `true` if the text box can show multiple lines of text, `false` if it only shows one.
 `text` | The text in the text box.
