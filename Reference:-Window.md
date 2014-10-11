@@ -25,8 +25,8 @@ function | description
 
 event | description
 ------|------------
-`on_key_down(key)` | Occurs when the user presses a key while the window has focus.
-`on_key_up(key)` | Occurs when the user releases a key while the window has focus.
+`on_key_down(key, modifiers)` | Occurs when the user presses a key while the window has focus.
+`on_key_up(key, modifiers)` | Occurs when the user releases a key while the window has focus.
 `on_mouse_down(button, x, y)` | Occurs when the user releases a mouse button while the mouse cursor is over the window.
 `on_mouse_move(x, y)` | Occurs when the user moves the mouse cursor over the window.
 `on_mouse_up(button, x, y)` | Occurs when the user presses a mouse button while the mouse cursor is over the window.
