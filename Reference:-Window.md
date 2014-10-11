@@ -1,5 +1,3 @@
-#Window
-
 A window with an entry in the task bar. Normally, you only have one of these in your application.
 
 ##Members
