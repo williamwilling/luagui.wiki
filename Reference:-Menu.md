@@ -6,7 +6,7 @@ A menu on the [menu bar](./Reference:-Menu-bar).
 
 property | description
 ---------|------------
-name | The menu's name.
+text | The menu's text.
 
 function | description
 ---------|------------
