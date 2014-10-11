@@ -15,6 +15,6 @@ y | The image's y-coordinate in pixels relative to the [window](./Reference:-Win
 
 event | description
 ------|------------
-on_mouse_down | Occurs when the user releases a mouse button while the mouse cursor is over the image.
-on_mouse_over | Occurs when the user moves the mouse cursor over the image.
-on_mouse_up | Occurs when the user presses a mouse button while the mouse cursor is over the image.
+on_mouse_down(button, x, y) | Occurs when the user releases a mouse button while the mouse cursor is over the image.
+on_mouse_over(x, y) | Occurs when the user moves the mouse cursor over the image.
+on_mouse_up(button, x, y) | Occurs when the user presses a mouse button while the mouse cursor is over the image.
