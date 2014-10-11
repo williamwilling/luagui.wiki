@@ -1,4 +1,4 @@
-**Create an Open File dialog**
+**Creating an Open File dialog**
 
     require "gui"
 
@@ -10,7 +10,7 @@
     
     gui.run()
 
-**Create a Save File dialog**
+**Creating a Save File dialog**
 
     require "gui"
 
