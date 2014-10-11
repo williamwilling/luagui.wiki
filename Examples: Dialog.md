@@ -1,5 +1,6 @@
 **Creating a modeless dialog box**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -10,9 +11,11 @@
     dialog:show_modeless()
     
     gui.run()
+```
 
 **Creating a modal dialog box**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -23,9 +26,11 @@
     dialog:show_modal()
     
     gui.run()
+```
 
 **Adding a button to a dialog box**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -44,3 +49,4 @@
     dialog:show_modal()
     
     gui.run()
+```
