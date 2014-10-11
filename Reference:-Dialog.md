@@ -18,6 +18,7 @@ property | description
 function | description
 ---------|------------
 `add_button()` | Creates a [button](./Reference:-Button) and adds it to the dialog.
+`add_image()` | Creates an [image](./Reference:-Image) and adds it to the dialog.
 `add_label()` | Creates a [label](./Reference:-Label) and adds it to the dialog.
 `add_text_box()` | Creates a [text box](./Reference:-Text-box) and adds it to the dialog.
 `close()` | Closes the dialog.
