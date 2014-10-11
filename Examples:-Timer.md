@@ -23,7 +23,7 @@ gui.run()
 
 **Animating using a timer**
 
-```gui
+```lua
 require "gui"
 
 local window = gui.create_window()
