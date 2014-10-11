@@ -1,35 +1,35 @@
 **Creating a button**
 
 ```lua
-    require "gui"
+require "gui"
 
-    local window = gui.create_window()
-    window.title = "Button Demo"
+local window = gui.create_window()
+window.title = "Button Demo"
 
-    local button = window:add_button()
-    button.x = 10
-    button.y = 10
-    button.text = "OK"
+local button = window:add_button()
+button.x = 10
+button.y = 10
+button.text = "OK"
 
-    gui.run()
+gui.run()
 ```
 
 **Responding to a button click**
 
 ```lua
-    require "gui"
+require "gui"
 
-    local window = gui.create_window()
-    window.title = "Click Demo"
+local window = gui.create_window()
+window.title = "Click Demo"
 
-    local button = window:add_button()
-    button.x = 10
-    button.y = 10
-    button.text = "OK"
+local button = window:add_button()
+button.x = 10
+button.y = 10
+button.text = "OK"
 
-    function button:on_click()
-      button.text = "You clicked?"
-    end
+function button:on_click()
+  button.text = "You clicked?"
+end
 
-    gui.run()
+gui.run()
 ```
