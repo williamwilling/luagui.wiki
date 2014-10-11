@@ -8,18 +8,18 @@ A dialog can be either modal or modeless. When a dialog is modal, the dialog's p
 
 property | description
 ---------|------------
-background_color | The background color of the inside of the dialog.
-height | The height of the inside of the dialog in pixels.
-title | The text shown in the dialog's title bar.
-width | The width of the inside of the dialog in pixels.
-x | The dialog's x-coordinate in pixels relative to the screen.
-y | The dialog's y-coordinate in pixels relative to the screen.
+`background_color` | The background color of the inside of the dialog.
+`height` | The height of the inside of the dialog in pixels.
+`title` | The text shown in the dialog's title bar.
+`width` | The width of the inside of the dialog in pixels.
+`x` | The dialog's x-coordinate in pixels relative to the screen.
+`y` | The dialog's y-coordinate in pixels relative to the screen.
 
 function | description
 ---------|------------
-add_button() | Creates a [button](./Reference:-Button) and adds it to the dialog.
-add_label() | Creates a [label](./Reference:-Label) and adds it to the dialog.
-add_text_box() | Creates a [text box](./Reference:-Text-box) and adds it to the dialog.
-close() | Closes the dialog.
-show_modal() | Show the dialog as a modal dialog.
-show_modeless() | Show the dialog as a modeless dialog.
+`add_button()` | Creates a [button](./Reference:-Button) and adds it to the dialog.
+`add_label()` | Creates a [label](./Reference:-Label) and adds it to the dialog.
+`add_text_box()` | Creates a [text box](./Reference:-Text-box) and adds it to the dialog.
+`close()` | Closes the dialog.
+`show_modal()` | Show the dialog as a modal dialog.
+`show_modeless()` | Show the dialog as a modeless dialog.
