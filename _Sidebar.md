@@ -13,5 +13,6 @@
   * [File dialog](https://github.com/williamwilling/luagui/wiki/Reference:-File-dialog)
   * [Image](https://github.com/williamwilling/luagui/wiki/Reference:-Image)
   * [Label](https://github.com/williamwilling/luagui/wiki/Reference:-Label)
+  * [Menu](https://github.com/williamwilling/luagui/wiki/Reference:-Menu)
   * [Menu bar](https://github.com/williamwilling/luagui/wiki/Reference:-Menu-bar)
   * [Window](https://github.com/williamwilling/luagui/wiki/Reference:-Window)
