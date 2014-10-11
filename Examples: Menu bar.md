@@ -1,5 +1,6 @@
 **Adding a menu to the menu bar**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -8,9 +9,11 @@
     window.menu_bar:add_menu("&File")
 
     gui.run()
+```
 
 **Adding a menu item to a menu**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -20,9 +23,11 @@
     file_menu:add_item("E&xit")
 
     gui.run()
+```
 
 **Responding to selecting a menu item**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -36,3 +41,4 @@
     end
 
     gui.run()
+```
