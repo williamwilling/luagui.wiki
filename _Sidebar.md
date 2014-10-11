@@ -6,6 +6,7 @@
   * [Label](https://github.com/williamwilling/luagui/wiki/Examples:-Label)
   * [Menu bar](https://github.com/williamwilling/luagui/wiki/Examples:-Menu-bar)
   * [Text box](https://github.com/williamwilling/luagui/wiki/Examples:-Text-box)
+  * [Timer](https://github.com/williamwilling/luagui/wiki/Examples:-Timer)
   * [Window](https://github.com/williamwilling/luagui/wiki/Examples:-Window)
 
 * Reference
