@@ -15,4 +15,4 @@ function | description
 ---------|------------
 `create_timer()` | Creates a [timer](./Reference:-Timer).
 `create_window()` | Creates and shows a [window](./Reference:-Window).
-`run()` | Start the main event loop.
+`run()` | Starts the main event loop.
