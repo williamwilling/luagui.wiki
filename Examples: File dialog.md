@@ -1,5 +1,6 @@
 **Creating an Open File dialog**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -9,9 +10,11 @@
     file_dialog:open()
     
     gui.run()
+```
 
 **Creating a Save File dialog**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -21,9 +24,11 @@
     file_dialog:save()
     
     gui.run()
+```
 
 **Opening the file that has been selected in a file dialog**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -42,9 +47,11 @@
     end
     
     gui.run()
+```
 
 **Filtering the files in a file dialog**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -60,3 +67,4 @@
     file_dialog:open()
     
     gui.run()
+```
