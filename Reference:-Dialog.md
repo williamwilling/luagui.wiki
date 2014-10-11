@@ -1,0 +1,25 @@
+#Dialog
+
+A window without an entry in the task bar. A dialog must be a child of a [window](./Reference:-Window).
+
+A dialog can be either modal or modeless. When a dialog is modal, the dialog's parent is blocked to the user for as long as the dialog is open. When a dialog is modeless, the user can interact with the dialog's parent while the dialog is open.
+
+##Members
+
+property | description
+---------|------------
+background_color | The background color of the inside of the dialog.
+height | The height of the inside of the dialog in pixels.
+title | The text shown in the dialog's title bar.
+width | The width of the inside of the dialog in pixels.
+x | The dialog's x-coordinate in pixels relative to the screen.
+y | The dialog's y-coordinate in pixels relative to the screen.
+
+function | description
+---------|------------
+add_button() | Creates a [button](./Reference:-Button) and adds it to the dialog.
+add_label() | Creates a [label](./Reference:-Label) and adds it to the dialog.
+add_text_box() | Creates a [text box](./Reference:-Text-box) and adds it to the dialog.
+close() | Closes the dialog.
+show_modal() | Show the dialog as a modal dialog.
+show_modeless() | Show the dialog as a modeless dialog.
