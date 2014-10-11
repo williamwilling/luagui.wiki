@@ -4,8 +4,8 @@ A window with an entry in the task bar. Normally, you only have one of these in 
 
 ##Members
 
-properties | description
------------|------------
+property | description
+---------|------------
 background_color | The background color of the window's inside.
 height | The height of the inside of the window in pixels.
 title | The text that is shown in the window's title bar.
@@ -13,8 +13,8 @@ width | The width of the inside of the window in pixels.
 x | The window's x-coordinate in pixels relative to the screen.
 y | The window's y-coordinate in pixels relative to the screen.
 
-functions | description
-----------|------------
+function | description
+---------|------------
 add_button() | Creates a [button](./Reference:--Button) and adds it to the window.
 add_image() | Creates an [image](./Reference:-Image) and adds it to the window.
 add_label() | Creates a [label](./Reference:-Label) and adds it to the window.
@@ -22,3 +22,11 @@ add_text_box() | Creates a [text box](./Reference:-Text-box) and adds it to the 
 close() | Closes the window.
 create_dialog() | Creates a [dialog](./Reference:-Dialog) with the window as its parent.
 create_file_dialog() | Creates a [file dialog](./Reference:-File-dialog) with the window as its parent.
+
+event | description
+------|------------
+on_key_down(key) | Occurs when the user presses a key while the window has focus.
+on_key_up(key) | Occurs when the user releases a key while the window has focus.
+on_mouse_down(button, x, y) | Occurs when the user releases a mouse button while the mouse cursor is over the window.
+on_mouse_move(x, y) | Occurs when the user moves the mouse cursor over the window.
+on_mouse_up(button, x, y) | Occurs when the user presses a mouse button while the mouse cursor is over the window.
