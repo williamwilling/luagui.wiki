@@ -11,8 +11,8 @@ height | The button's height in pixels.
 text | The text that is displayed on the button.
 text_color | The color of the text on the button.
 width | The button's width in pixels.
-x | The x-coordinate of the button.
-y | The y-coordinate of the button.
+x | The x-coordinate of the button in pixels relative to the [window](./Reference:-Window).
+y | The y-coordinate of the button in pixels relative to the [window](./Reference:-Window).
 
 function | description
 ---------|------------
