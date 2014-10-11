@@ -8,4 +8,5 @@
   * [Window](https://github.com/williamwilling/luagui/wiki/Examples:-Window)
 
 * Reference
+  * [Button](https://github.com/williamwilling/luagui/wiki/Reference:-Button)
   * [Window](https://github.com/williamwilling/luagui/wiki/Reference:-Window)
