@@ -40,7 +40,7 @@
     require "gui"
 
     local window = gui.create_window()
-    window.title = "Mouse Button Demo"
+    window.title = "Mouse Movement Demo"
     
     local label = window:add_label()
     
