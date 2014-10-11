@@ -10,4 +10,4 @@ name | The menu's name.
 
 function | description
 ---------|------------
-add_item(name) | Creates a [menu item](./Reference:-Menu-item) with the specified name and adds it to the menu.
+add_item(text) | Creates a [menu item](./Reference:-Menu-item) with the specified text and adds it to the menu.
