@@ -9,4 +9,5 @@
 
 * Reference
   * [Button](https://github.com/williamwilling/luagui/wiki/Reference:-Button)
+  * [Dialog](https://github.com/williamwilling/luagui/wiki/Reference:-Dialog)
   * [Window](https://github.com/williamwilling/luagui/wiki/Reference:-Window)
