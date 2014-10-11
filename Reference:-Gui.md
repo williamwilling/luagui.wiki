@@ -13,6 +13,6 @@ property | description
 
 function | description
 ---------|------------
-`create_window()` | Creates and shows a [window](./Reference:-Window).
 `create_timer()` | Creates a [timer](./Reference:-Timer).
+`create_window()` | Creates and shows a [window](./Reference:-Window).
 `run()` | Start the main event loop.
