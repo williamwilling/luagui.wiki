@@ -19,4 +19,5 @@
   * [Menu item](https://github.com/williamwilling/luagui/wiki/Reference:-Menu-item)
   * [Mouse](https://github.com/williamwilling/luagui/wiki/Reference:-Mouse)
   * [Text box](https://github.com/williamwilling/luagui/wiki/Reference:-Text-box)
+  * [Timer](https://github.com/williamwilling/luagui/wiki/Reference:-Timer)
   * [Window](https://github.com/williamwilling/luagui/wiki/Reference:-Window)
