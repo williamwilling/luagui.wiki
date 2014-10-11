@@ -7,7 +7,7 @@ local window = gui.create_window()
 window.title = "Mouse Demo"
 
 local timer = gui.create_timer()
-timer.interval = 0.01
+timer.interval = 0.1
 timer:start()
 
 function timer:on_tick()
