@@ -8,13 +8,13 @@ Note that when you create a timer, it isn't active yet; you need to call `timer:
 
 property | description
 ---------|------------
-interval | The interval in seconds between `on_tick` events.
+`interval` | The interval in seconds between `on_tick` events.
 
 function | description
 ---------|------------
-start() | Starts the timer. The timer will start to raise `on_tick` events.
-stop() | Stops the timer. The timer will stop raising `on_tick` events.
+`start()` | Starts the timer. The timer will start to raise `on_tick` events.
+`stop()` | Stops the timer. The timer will stop raising `on_tick` events.
 
 event | description
 ------|------------
-on_tick(delta_time) | Occurs each time when the timer's interval expires.
+`on_tick(delta_time)` | Occurs each time when the timer's interval expires.
