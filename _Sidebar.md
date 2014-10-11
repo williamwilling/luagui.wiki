@@ -10,4 +10,5 @@
 * Reference
   * [Button](https://github.com/williamwilling/luagui/wiki/Reference:-Button)
   * [Dialog](https://github.com/williamwilling/luagui/wiki/Reference:-Dialog)
+  * [File dialog](https://github.com/williamwilling/luagui/wiki/Reference:-File-dialog)
   * [Window](https://github.com/williamwilling/luagui/wiki/Reference:-Window)
