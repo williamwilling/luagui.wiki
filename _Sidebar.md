@@ -15,6 +15,7 @@
   * [Button](https://github.com/williamwilling/luagui/wiki/Reference:-Button)
   * [Dialog](https://github.com/williamwilling/luagui/wiki/Reference:-Dialog)
   * [File dialog](https://github.com/williamwilling/luagui/wiki/Reference:-File-dialog)
+  * [Gui](https://github.com/williamwilling/luagui/wiki/Reference:-Gui)
   * [Image](https://github.com/williamwilling/luagui/wiki/Reference:-Image)
   * [Keyboard](https://github.com/williamwilling/luagui/wiki/Reference:-Keyboard)
   * [Label](https://github.com/williamwilling/luagui/wiki/Reference:-Label)
