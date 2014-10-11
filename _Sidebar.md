@@ -17,4 +17,5 @@
   * [Menu](https://github.com/williamwilling/luagui/wiki/Reference:-Menu)
   * [Menu bar](https://github.com/williamwilling/luagui/wiki/Reference:-Menu-bar)
   * [Menu item](https://github.com/williamwilling/luagui/wiki/Reference:-Menu-item)
+  * [Mouse](https://github.com/williamwilling/luagui/wiki/Reference:-Mouse)
   * [Window](https://github.com/williamwilling/luagui/wiki/Reference:-Window)
