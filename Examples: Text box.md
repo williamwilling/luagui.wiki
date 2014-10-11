@@ -1,5 +1,6 @@
 **Creating a text box**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -11,9 +12,11 @@
     text_box.width = 150
     
     gui.run()
+```
 
 **Creating a multiline textbox**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -27,9 +30,11 @@
     text_box.height = 200
     
     gui.run()
+```
 
 **Enabling word wrap**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -44,9 +49,11 @@
     text_box.height = 200
     
     gui.run()
+```
 
 **Changing the text in a text box**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -59,9 +66,11 @@
     text_box.text = "It was many and many a year ago,\nIn a kingdom by the sea."
     
     gui.run()
+```
 
 **Responding to a text change**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -76,3 +85,4 @@
     end
     
     gui.run()
+```
