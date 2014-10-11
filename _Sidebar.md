@@ -2,6 +2,7 @@
   * [Button](https://github.com/williamwilling/luagui/wiki/Examples:-Button)
   * [Dialog](https://github.com/williamwilling/luagui/wiki/Examples:-Dialog)
   * [File dialog](https://github.com/williamwilling/luagui/wiki/Examples:-File-dialog)
+  * [Image](https://github.com/williamwilling/luagui/wiki/Examples:-Image)
   * [Label](https://github.com/williamwilling/luagui/wiki/Examples:-Label)
   * [Menu bar](https://github.com/williamwilling/luagui/wiki/Examples:-Menu-bar)
   * [Text box](https://github.com/williamwilling/luagui/wiki/Examples:-Text-box)
