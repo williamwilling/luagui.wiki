@@ -15,4 +15,5 @@
   * [Label](https://github.com/williamwilling/luagui/wiki/Reference:-Label)
   * [Menu](https://github.com/williamwilling/luagui/wiki/Reference:-Menu)
   * [Menu bar](https://github.com/williamwilling/luagui/wiki/Reference:-Menu-bar)
+  * [Menu item](https://github.com/williamwilling/luagui/wiki/Reference:-Menu-item)
   * [Window](https://github.com/williamwilling/luagui/wiki/Reference:-Window)
