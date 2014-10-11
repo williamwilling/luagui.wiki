@@ -1,5 +1,6 @@
 **Creating a button**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -11,9 +12,11 @@
     button.text = "OK"
 
     gui.run()
+```
 
 **Responding to a button click**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -29,3 +32,4 @@
     end
 
     gui.run()
+```
