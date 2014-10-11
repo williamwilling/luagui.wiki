@@ -1,5 +1,6 @@
 **Creating a label**
 
+```lua
     require "gui"
 
     local window = gui.create_window()
@@ -11,3 +12,4 @@
     label.text = "Hello, world!"
 
     gui.run()
+```
