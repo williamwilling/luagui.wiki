@@ -25,3 +25,13 @@ function | description
 `close()` | Closes the dialog.
 `show_modal()` | Show the dialog as a modal dialog.
 `show_modeless()` | Show the dialog as a modeless dialog.
+
+event | description
+------|------------
+`on_key_down(key, modifiers)` | Occurs when the user presses a key while the dialog has focus.
+`on_key_up(key, modifiers)` | Occurs when the user releases a key while the dialog has focus.
+`on_mouse_down(button, x, y)` | Occurs when the user releases a mouse button while the mouse cursor is over the dialog.
+`on_mouse_move(x, y)` | Occurs when the user moves the mouse cursor over the dialog.
+`on_mouse_up(button, x, y)` | Occurs when the user presses a mouse button while the mouse cursor is over the dialog.
+`on_move()` | Occurs when the user moves the dialog.
+`on_resize()` | Occurs when the user resizes the dialog.
