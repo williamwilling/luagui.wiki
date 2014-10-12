@@ -32,3 +32,5 @@ event | description
 `on_mouse_down(button, x, y)` | Occurs when the user releases a mouse button while the mouse cursor is over the window.
 `on_mouse_move(x, y)` | Occurs when the user moves the mouse cursor over the window.
 `on_mouse_up(button, x, y)` | Occurs when the user presses a mouse button while the mouse cursor is over the window.
+`on_move()` | Occurs when the user moves the window.
+`on_resize()` | Occurs when the user resizes the window.
