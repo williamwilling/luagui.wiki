@@ -9,6 +9,7 @@ property | description
 `background_color` | The background color of the window's inside.
 `height` | The height of the inside of the window in pixels.
 `menu_bar` | The window's [menu bar](./Reference:-Menu-bar).
+`resizable` | `true` if the user can resize the window, `false` if the size of the window is fixed.
 `title` | The text that is shown in the window's title bar.
 `width` | The width of the inside of the window in pixels.
 `x` | The window's x-coordinate in pixels relative to the screen.
