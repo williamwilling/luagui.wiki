@@ -7,7 +7,7 @@ An image, displayed in a [window](./Reference:-Window).
 property | description
 ---------|------------
 `anchor` | The sides of the [window](./Reference:-Window) the image anchors to.
-`file` | The path of the file that contains the image.
+`file_name` | The path of the file that contains the image.
 `height` | The image's height in pixels.
 `width` | The image's width in pixels.
 `x` | The image's x-coordinate in pixels relative to the [window](./Reference:-Window).
