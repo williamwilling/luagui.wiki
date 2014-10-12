@@ -10,6 +10,7 @@ property | description
 ---------|------------
 `background_color` | The background color of the inside of the dialog.
 `height` | The height of the inside of the dialog in pixels.
+`resizable` | `true` if the user can resize the dialog, `false` if the size of the dialog is fixed.
 `title` | The text shown in the dialog's title bar.
 `width` | The width of the inside of the dialog in pixels.
 `x` | The dialog's x-coordinate in pixels relative to the screen.
