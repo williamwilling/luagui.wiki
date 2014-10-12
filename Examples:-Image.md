@@ -7,7 +7,7 @@ local window = gui.create_window()
 window.title = "Image Demo"
 
 local image = window:add_image()
-image.file = "logo.png"
+image.file_name = "logo.png"
 
 gui.run()
 ```
@@ -21,13 +21,13 @@ local window = gui.create_window()
 window.title = "Mouse Button Demo"
 
 local image = window:add_image()
-image.file = "logo.png"
+image.file_name = "logo.png"
 
 function image:on_mouse_up(button)
   if button == "left" then
-    image.file = "left.jpg"
+    image.file_name = "left.jpg"
   elseif button == "right" then
-    image.file = "right.jpg"
+    image.file_name = "right.jpg"
   end
 end
 
@@ -45,7 +45,7 @@ window.title = "Mouse Movement Demo"
 local label = window:add_label()
     
 local image = window:add_image()
-image.file = "logo.png"
+image.file_name = "logo.png"
 image.x = 25
 image.y = label.height
 
