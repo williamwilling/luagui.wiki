@@ -6,7 +6,7 @@ A window with an entry in the task bar. Normally, you only have one of these in 
 
 property | description
 ---------|------------
-`background_color` | The background color of the window's inside.
+`background_color` | The background color of the window's inside. Example: window.background_color = {1, 0, 0.5}
 `height` | The height of the inside of the window in pixels.
 `menu_bar` | The window's [menu bar](./Reference:-Menu-bar).
 `resizable` | `true` if the user can resize the window, `false` if the size of the window is fixed.
