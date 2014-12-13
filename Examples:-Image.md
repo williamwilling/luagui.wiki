@@ -56,7 +56,7 @@ end
 gui.run()
 ```
 
-**Destroying an image**
+**Destroying an image** _v3_
 
 ```lua
 require "gui"
