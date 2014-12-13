@@ -34,7 +34,7 @@ end
 gui.run()
 ```
 
-**Destroying a button**
+**Destroying a button** _v3_
 
 ```lua
 require "gui"
