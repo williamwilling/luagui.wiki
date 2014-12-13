@@ -17,6 +17,10 @@ property | description
 `x` | The text box's x-coordinate in pixels relative to the [window](./Reference:-Window).
 `y` | The text box's y-coordinate in pixels relative to the [window](./Reference:-Window).
 
+function | description
+---------|------------
+`destroy()` | Removes the text box from its [window](./Reference:-Window). Once a text box is destroyed, you can't access its properties, call its functions, or listen to its events anymore. _v3_
+
 event | description
 ------|------------
 `on_mouse_down(button, x, y)` | Occurs when the user releases a mouse button while the mouse cursor is over the text box.
