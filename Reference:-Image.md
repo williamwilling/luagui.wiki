@@ -15,7 +15,7 @@ property | description
 
 function | description
 ---------|------------
-`destroy()` | Removes the image from its window. Once an image is destroyed, you can't access its properties, call its functions, or listen to its events anymore.
+`destroy()` | Removes the image from its [window](./Reference:-Window). Once an image is destroyed, you can't access its properties, call its functions, or listen to its events anymore.
 
 event | description
 ------|------------
