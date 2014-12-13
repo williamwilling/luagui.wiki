@@ -14,7 +14,7 @@ label.text = "Hello, world!"
 gui.run()
 ```
 
-**Enabling word wrap**
+**Enabling word wrap** _v3_
 
 ```lua
 require 'gui'
@@ -30,7 +30,7 @@ label.word_wrap = true
 gui.run()
 ```
 
-**Destroying a label**
+**Destroying a label** _v3_
 
 ```lua
 require "gui"
