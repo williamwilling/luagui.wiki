@@ -13,6 +13,10 @@ property | description
 `x` | The image's x-coordinate in pixels relative to the [window](./Reference:-Window).
 `y` | The image's y-coordinate in pixels relative to the [window](./Reference:-Window).
 
+function | description
+---------|------------
+`destroy()` | Removes the image from its window. Once an image is destroyed, you can't access its properties, call its functions, or listen to its events anymore.
+
 event | description
 ------|------------
 `on_mouse_down(button, x, y)` | Occurs when the user releases a mouse button while the mouse cursor is over the image.
