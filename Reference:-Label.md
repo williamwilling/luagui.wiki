@@ -13,6 +13,10 @@ property | description
 `x` | The label's x-coordinate in pixels relative to the [window](./Reference:-Window).
 `y` | The label's y-coordinate in pixels relative to the [window](./Reference:-Window).
 
+function | description
+---------|------------
+`destroy()` | Removes the label from its window. Once a label is destroyed, you can't access its properties, call its functions, or listen to its events anymore.
+
 event | description
 ------|------------
 `on_mouse_down(button, x, y)` | Occurs when the user releases a mouse button while the mouse cursor is over the label.
