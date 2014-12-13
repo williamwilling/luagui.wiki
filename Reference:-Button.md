@@ -17,6 +17,7 @@ property | description
 function | description
 ---------|------------
 `click()` | Simulates a mouse click on the button.
+`destroy()` | Removes the button from its window. Once a button is destroyed, you can't access its properties, call its functions, or listen to its events anymore.
 
 event | description
 ------|------------
