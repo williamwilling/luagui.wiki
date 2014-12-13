@@ -15,7 +15,7 @@ property | description
 
 function | description
 ---------|------------
-`destroy()` | Removes the label from its window. Once a label is destroyed, you can't access its properties, call its functions, or listen to its events anymore.
+`destroy()` | Removes the label from its [window](./Reference:-Window). Once a label is destroyed, you can't access its properties, call its functions, or listen to its events anymore.
 
 event | description
 ------|------------
