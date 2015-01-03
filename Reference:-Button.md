@@ -11,6 +11,7 @@ property | description
 `text` | The text that is displayed on the button.
 `text_color` | The color of the text on the button.
 `width` | The button's width in pixels.
+`word_wrap` | `true` if words that don't fit on the button automatically wrap to the next line, `false` if long lines will be cut off. _v3_
 `x` | The x-coordinate of the button in pixels relative to the [window](./Reference:-Window).
 `y` | The y-coordinate of the button in pixels relative to the [window](./Reference:-Window).
 
