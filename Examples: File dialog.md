@@ -20,7 +20,7 @@ require "gui"
 local window = gui.create_window()
 window.title = "Save File Dialog Demo"
     
-local file_dialog =window:create_file_dialog()
+local file_dialog = window:create_file_dialog()
 file_dialog:save()
     
 gui.run()
