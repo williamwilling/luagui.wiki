@@ -27,6 +27,7 @@ function | description
 
 event | description
 ------|------------
+`on_closing()` | Occurs when the window is about to close. Return `false` from the event handler to prevent the window from closing. _v4_
 `on_key_down(key, modifiers)` | Occurs when the user presses a key while the window has focus.
 `on_key_up(key, modifiers)` | Occurs when the user releases a key while the window has focus.
 `on_mouse_down(button, x, y)` | Occurs when the user releases a mouse button while the mouse cursor is over the window.
