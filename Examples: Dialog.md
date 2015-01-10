@@ -50,3 +50,21 @@ dialog:show_modal()
     
 gui.run()
 ```
+
+**Preventing a dialog box from closing** _v4_
+
+```lua
+require 'gui'
+
+local window = gui.create_window()
+window.title = "Close Demo"
+
+local dialog = window:create_dialog()
+function dialog:on_closing()
+  return false
+end
+
+dialog:show_modeless()
+
+gui.run()
+```
