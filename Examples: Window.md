@@ -9,6 +9,21 @@ window.title = "Window Demo"
 gui.run()
 ```
 
+**Preventing a window from closing** _v4_
+
+```lua
+require 'gui'
+
+local window = gui.create_window()
+window.title = "Close Demo"
+
+function window:on_closing()
+  return false
+end
+
+gui.run()
+```
+
 **Receiving keyboard events**
 
 ```lua
