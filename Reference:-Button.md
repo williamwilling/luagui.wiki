@@ -19,7 +19,8 @@ property | description
 function | description
 ---------|------------
 `click()` | Simulates a mouse click on the button.
-`destroy()` | Removes the button from its [window](./Reference:-Window). Once a button is destroyed, you can't access its properties, call its functions, or listen to its events anymore.
+`destroy()` | Removes the button from its [window](./Reference:-Window). Once a button is destroyed, you can't access its properties, call its functions, or listen to its events anymore. _v3_
+`focus()` | Gives the keyboard focus to the button. _v4_
 
 event | description
 ------|------------
