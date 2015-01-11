@@ -5,6 +5,7 @@ A button in a window or on a dialog box.
 
 property | description
 ---------|------------
+`alignment` | The position of text on the button. Valid values are `top left`, `top right`, `bottom left`, `bottom right`, `top`, `bottom`, `left`, `right`, and `center`. _v4_
 `anchor` | The sides of the window the button anchors to.
 `background_color` | The button's background color.
 `height` | The button's height in pixels.
