@@ -20,6 +20,7 @@ property | description
 function | description
 ---------|------------
 `destroy()` | Removes the text box from its [window](./Reference:-Window). Once a text box is destroyed, you can't access its properties, call its functions, or listen to its events anymore. _v3_
+`focus()` | Gives the keyboard focus to the text box. _v4_
 
 event | description
 ------|------------
