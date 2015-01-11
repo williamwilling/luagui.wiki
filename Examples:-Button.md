@@ -34,10 +34,25 @@ end
 gui.run()
 ```
 
+**Changing the alignment of text on a button** _v4_
+
+```lua
+require "gui"
+
+local window = gui.create_window()
+window.title = "Alignment Demo"
+
+local button = window:add_button()
+button.text = "Hello"
+button.height = 100
+button.alignment = "bottom left"
+
+gui.run()
+```
 **Enabling word wrap** _v3_
 
 ```lua
-require 'gui'
+require "gui"
 
 local window = gui.create_window()
 window.title = "Word Wrap Demo"
