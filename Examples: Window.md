@@ -9,6 +9,36 @@ window.title = "Window Demo"
 gui.run()
 ```
 
+**Responding to window movement**
+
+```lua
+require "gui"
+
+local window = gui.create_window()
+window.title = "Move Demo"
+
+function window:on_move()
+  window.title = window.x .. ", " .. window.y
+end
+
+gui.run()
+```
+
+**Responding to window resizing**
+
+```lua
+require "gui"
+
+local window = gui.create_window()
+window.title = "Resize Demo"
+
+function window:on_resize()
+  window.title = window.width .. ", " .. window.height
+end
+
+gui.run()
+```
+
 **Preventing a window from closing** _v4_
 
 ```lua
