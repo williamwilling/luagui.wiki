@@ -6,6 +6,7 @@ A label with static text.
 
 property | description
 ---------|------------
+`anchor` | The sides of the window the label anchors to. _v4_
 `background_color` | The label's background color. _v4_
 `height` | The label's height in pixels.
 `text` | The text that is displayed on the label. If `width` is set to 0 when you change the text, the label's width is automatically updated to fit the new text.
