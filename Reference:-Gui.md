@@ -10,6 +10,7 @@ property | description
 ---------|------------
 `keyboard` | The current state of the [keyboard](./Reference:-Keyboard).
 `mouse` | The current state of the [mouse](./Reference:-Mouse).
+`version` | The current version of the Lua GUI.
 
 function | description
 ---------|------------
