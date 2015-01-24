@@ -123,6 +123,40 @@ text_box.selection.to = 8
 gui.run()
 ```
 
+**Selecting all text in a text box** _v5_
+
+```lua
+require "gui"
+
+local window = gui.create_window()
+window.title = "Select All Demo"
+
+local text_box = window:add_text_box()
+text_box.text = "One, two, many"
+text_box.selection = { from = 1, to = #text_box.text }
+
+gui.run()
+```
+
+**Replacing selected text** _v5_
+
+```lua
+require "gui"
+
+local window = gui.create_window()
+window.title = "Replace Demo"
+
+local text_box = window:add_text_box()
+text_box.text = "One, two, many"
+text_box.selection = {
+  from = 4,
+  to = 9,
+  text = " too"
+}
+
+gui.run()
+```
+
 **Destroying a text box** _v3_
 
 ```lua
