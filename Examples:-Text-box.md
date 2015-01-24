@@ -87,6 +87,29 @@ end
 gui.run()
 ```
 
+**Giving a text box focus** _v4_
+
+```lua
+require "gui"
+
+local window = gui.create_window()
+window.title = "Focus Demo"
+
+local focused_box = window:add_text_box()
+local non_focused_box = window:add_text_box()
+non_focused_box.y = focused_box.height
+
+local button = window:add_button()
+button.y = focused_box.height + non_focused_box.height
+button.text = "Focus"
+
+function button:on_click()
+  non_focused_box:focus()
+end
+
+gui.run()
+```
+
 **Destroying a text box** _v3_
 
 ```lua
