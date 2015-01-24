@@ -10,6 +10,9 @@ property | description
 `background_color` | The text box's background color.
 `height` | The text box's height in pixels.
 `multiline` | `true` if the text box can show multiple lines of text, `false` if it only shows one.
+`selection.from` | If text has been selected in the text box, the index of the first character that is selected. If no text has been selected, the position of the text caret. _v5_
+`selection.text` | The text that is currently selected in the text box. _v5_
+`selection.to` | If text has been selected in the text box, the index of the last character that is selected, or `nil` if no text has been selected. _v5_
 `text` | The text in the text box.
 `text_color` | The color of the text in the text box.
 `width` | The text box's width in pixels.
