@@ -95,17 +95,30 @@ require "gui"
 local window = gui.create_window()
 window.title = "Focus Demo"
 
-local focused_box = window:add_text_box()
-local non_focused_box = window:add_text_box()
-non_focused_box.y = focused_box.height
-
+local text_box = window:add_text_box()
 local button = window:add_button()
-button.y = focused_box.height + non_focused_box.height
+button.y = text_box.height
 button.text = "Focus"
 
 function button:on_click()
-  non_focused_box:focus()
+  text_box:focus()
 end
+
+gui.run()
+```
+
+**Selecting text in a text box** _v5_
+
+```lua
+require "gui"
+
+local window = gui.create_window()
+window.title = "Selection Demo"
+
+local text_box = window:add_text_box()
+text_box.text = "One, two, many"
+text_box.selection.from = 6
+text_box.selection.to = 8
 
 gui.run()
 ```
