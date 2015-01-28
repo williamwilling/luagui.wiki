@@ -7,6 +7,7 @@ A menu item in a [menu](./Reference:-Menu).
 property | description
 ---------|------------
 `checked` | `true` if the menu item has a checkmark in front of it, `false` if it doesn't.
+`shortcut` | The shortcut key that is displayed next to the menu item. Note that you still have to write code to respond to the shortcut key.
 `text` | The menu item's text.
 
 function | description
