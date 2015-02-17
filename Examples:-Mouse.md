@@ -21,3 +21,14 @@ end
 
 gui.run()
 ```
+
+**Changing the mouse cursor**
+
+```lua
+require "gui"
+
+local window = gui.create_window()
+window.cursor = "magnifier"
+
+gui.run();
+```
