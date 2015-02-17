@@ -7,7 +7,7 @@ A window with an entry in the task bar. Normally, you only have one of these in 
 property | description
 ---------|------------
 `background_color` | The background color of the window's inside, given as red, green, blue values. Example: window.background_color = {1, 0, 0.5} 
-`cursor` | The mouse cursor you see when the cursor is inside the window. Valid values are `arrow`, `right arrow`, `hand`, `magnifier`, `no entry`, `question`, `size sinister`, `size baroque`, `size horizontal`, `size vertical`, `move`, `wait`, and `wait arrow`.
+`cursor` | The mouse cursor you see when the cursor is inside the window. Valid values are `arrow`, `right arrow`, `hand`, `magnifier`, `no entry`, `question`, `size sinister`, `size baroque`, `size horizontal`, `size vertical`, `move`, `wait`, and `wait arrow`. _v4_
 `height` | The height of the inside of the window in pixels.
 `menu_bar` | The window's [menu bar](./Reference:-Menu-bar).
 `resizable` | `true` if the user can resize the window, `false` if the size of the window is fixed.
