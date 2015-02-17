@@ -22,7 +22,7 @@ end
 gui.run()
 ```
 
-**Changing the mouse cursor**
+**Changing the mouse cursor** _v4_
 
 ```lua
 require "gui"
